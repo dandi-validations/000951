@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 1944
+By severity:
+  ERROR: 531
+  INFO: 1413
+By validator:
+  dandi: 1413
+  nwbinspector: 495
+  pynwb: 36
+By standard:
+  DANDI-LAYOUT: 1413
+  N/A: 531
